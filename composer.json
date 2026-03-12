@@ -1,0 +1,32 @@
+{
+  "name": "skynettechnologies/skynetaccessibility-scanner-bundle",
+  "type": "symfony-bundle",
+  "description": "Scan, monitor, and identify website accessibility issues across WCAG 2.0, 2.1, 2.2, ADA, Section 508, EN 301 549, UK Equality Act, Australian DDA, and Canada ACA. Get simple issue highlights with recommended fixes.",
+  "keywords": [
+    "symphony",
+    "accessibility",
+    "wcag",
+    "ada",
+    "scanner"
+  ],
+  "authors": [
+    {
+      "name": "Skynet Technologies USA LLC",
+      "email": "developer3@skynettechnologies.com"
+    }
+  ],
+  "license": "MIT",
+  "homepage": "https://skynettechnologies.com",
+  "support": {
+    "email": "support@skynettechnologies.com"
+  },
+  "autoload": {
+    "psr-4": {
+      "Skynettechnologies\\SkynetAccessibilityScannerBundle\\": ""
+    }
+  },
+  "require": {
+    "php": ">=8.1",
+    "symfony/framework-bundle": "^6.0|^7.0"
+  }
+}

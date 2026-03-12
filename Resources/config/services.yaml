@@ -1,0 +1,16 @@
+services:
+  # Register the DefaultAdminController and inject the necessary service
+  Skynettechnologies\SkynetAccessibilityScannerBundle\Controller\Admin\DefaultAdminController: ~
+  # Register the menu listener
+  Skynettechnologies\SkynetAccessibilityScannerBundle\Menu\MyMenuListener:
+    tags:
+      - { name: kernel.event_subscriber }
+
+  # Automatically register event listeners from your bundle
+  Skynettechnologies\SkynetAccessibilityScannerBundle\EventListener\:
+    resource: '../src/EventListener/*'  # Adjusted to the correct relative path
+    autowire: true
+    autoconfigure: true
+    public: true
+    tags:
+      - { name: kernel.event_subscriber }

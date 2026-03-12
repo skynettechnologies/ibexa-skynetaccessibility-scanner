@@ -1,0 +1,12 @@
+skynet_accessibility_scanner_bundle.index.admin:
+  path: /skynetaccessibilityscanner/{page}
+  defaults:
+    page: 1
+    _controller: 'Skynettechnologies\SkynetAccessibilityScannerBundle\Controller\Admin\DefaultAdminController::adminAction'
+
+
+
+
+
+
+
